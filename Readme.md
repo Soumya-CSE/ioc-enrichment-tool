@@ -21,7 +21,6 @@ It helps SOC analysts quickly investigate suspicious indicators, compare reputat
 * 📄 CSV report generation
 * 🧾 JSON report generation
 * 🔑 Environment-variable based API key management
-* 💻 Command-line interface
 * 🎯 Designed for SOC investigation workflows
 
 ---
