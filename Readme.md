@@ -3,7 +3,6 @@
 A lightweight **Python-based Threat Intelligence and IOC Enrichment Tool** designed for practical **SOC Analyst and Blue Team workflows**.
 
 The tool accepts **Indicators of Compromise (IOCs)** such as IP addresses, domains, URLs, and file hashes, then enriches them using multiple free-tier threat-intelligence platforms.
-
 It helps SOC analysts quickly investigate suspicious indicators, compare reputation data from multiple sources, calculate an overall risk verdict, and generate structured reports.
 
 ---
